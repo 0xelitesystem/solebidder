@@ -419,4 +419,4 @@ third party code.
 
 ## License
 
-MIT. Copyright (c) 2026 0xelitesystem. See LICENSE.
+MIT. Copyright (c) 2026 RBL Industries LLC. See LICENSE.

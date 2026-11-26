@@ -423,3 +423,7 @@ third party code.
 ## License
 
 MIT. Copyright (c) 2026 RBL Industries LLC. See LICENSE.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).

@@ -10,6 +10,9 @@ identifier and its registered child identifiers, for one named fiscal year, fetc
 USAspending by your own browser, or by your own machine from the [command line](#command-line),
 and badged with the endpoint, the filter method and the date the source publishes about itself.
 
+The same report runs from a terminal on Node 22 or later, with nothing to install:
+`npx solebidder "lockheed martin"`. See [Command line](#command-line).
+
 ## What this measures, and what it does not
 
 Read this before the numbers, because the first line of it is the one that gets misquoted.
